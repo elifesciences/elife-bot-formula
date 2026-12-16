@@ -312,6 +312,7 @@ WoS:
   do_not_schedule_assessment_keywords:
     - incomplete
     - inadequate
+    - limited
   send_by_protocol: ftp
   send_once_only: true
   send_article_types:
